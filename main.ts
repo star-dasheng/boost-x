@@ -1,4 +1,4 @@
-// Boost X entry program: validate POSTS.json and copy it to the output dir.
+// Boost X entry: validates POSTS.json and copies it to the output directory.
 // The house reads POSTS.json from the repository itself; this program just has
 // to run cleanly twice and write the same bytes both times.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
